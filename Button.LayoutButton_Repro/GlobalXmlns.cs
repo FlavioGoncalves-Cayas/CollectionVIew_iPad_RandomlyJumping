@@ -1,0 +1,2 @@
+[assembly: XmlnsDefinition("http://schemas.microsoft.com/dotnet/maui/global", "Button.LayoutButton_Repro")]
+[assembly: XmlnsDefinition("http://schemas.microsoft.com/dotnet/maui/global", "Button.LayoutButton_Repro.Pages")]
