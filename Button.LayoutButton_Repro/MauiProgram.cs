@@ -1,5 +1,5 @@
 ﻿using Microsoft.Extensions.Logging;
-// using Microsoft.Maui.Controls.Handlers.Items2;
+using Microsoft.Maui.Controls.Handlers.Items2;
 
 namespace Button.LayoutButton_Repro;
 
@@ -17,7 +17,7 @@ public static class MauiProgram
             });
         builder.ConfigureMauiHandlers(opt =>
         {
-            // opt.AddHandler<CollectionView, CollectionViewHandler2>();
+            opt.AddHandler<CollectionView, CollectionViewHandler2>();
         });
 
 #if DEBUG
